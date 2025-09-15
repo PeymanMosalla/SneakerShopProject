@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+:root{
+    --main-color:  #d1cfcf;
+    --font-color: #1a1616;
+    --button-color :#b00202;
+    --sec-color:#ebe7e7; 
+}
+
+@font-face {
+    font-family: 'oswald';
+    src: url(../css/fonts/Oswald-VariableFont_wght.ttf) format('truetype');
+}
+
+
+body{
+    font-family: 'oswald' , sans-serif;
+    margin: 0 auto;
+    background-color: var(--main-color);
+}
+
+
+h1{
+    margin: 30px 10px;
+}
+
+#cart-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cart-item {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item img {
+    width: 100px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.cart-item .cart-name{
+    width: 50px;
+    overflow: visible;
+}
+
+
+.fa-cart-arrow-down{
+    font-size: 20px;  
+}
+
+.main-nav{
+    width: 100%;
+}
+
+.main-nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: var(--font-color);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.main-nav ul li{
+    padding: 10px;
+    margin: 0 10px;
+    color: var(--sec-color);
+}
+
+li a{
+    color: var(--sec-color);
+}
+li a:hover{
+    color: var(--button-color);
+}
+
+.cart-final-total{
+    display: flex;
+    justify-content: flex-end;
+}
+.total-price{
+    margin: 20px;
+}
+
+.cart-qty .decrease-btn , .cart-qty .increase-btn , .delete-btn{
+    border: none;
+    background: none;
+    font-size: 1.5rem;
+    color: var(--sec-color);
+    cursor: pointer;
+    padding: 5px 10px;
+    background-color: var(--button-color);
+    border-radius: 15px;
+}
+
+.cart-qty .qty-value , .cart-item .cart-size , .cart-item .cart-total{
+    font-size: 1.5rem;
+    padding: 10px;
+}
+
+#final-total{
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
